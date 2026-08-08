@@ -1,0 +1,57 @@
+E-Commerce Sales Analytics — Power BI model notes
+=================================================
+
+Use this file if you build a Power BI dashboard from the CSVs / MySQL tables.
+This repo ships SQL + data + DAX specs. A .pbix binary is optional and not required
+to demonstrate the analysis.
+
+Model (star schema)
+-------------------
+Fact: order_items (+ order grain via orders)
+Dims: customers, products, date (built from order_dt), marketing_spend (semi-additive)
+
+Relationships
+-------------
+orders[customer_id] -> customers[customer_id]
+order_items[order_id] -> orders[order_id]
+order_items[product_id] -> products[product_id]
+marketing_spend[channel] related to customers[acq_channel] (inactive if needed)
+
+Core DAX measures
+-----------------
+Total Revenue =
+CALCULATE(
+    SUMX(order_items, order_items[qty] * order_items[unit_price]),
+    orders[order_status] = "delivered"
+)
+
+Orders =
+DISTINCTCOUNT(orders[order_id])
+
+AOV = DIVIDE([Total Revenue], [Orders])
+
+Gross Profit =
+SUMX(
+    order_items,
+    order_items[qty] * (order_items[unit_price] - RELATED(products[unit_cost]))
+)
+
+GM % = DIVIDE([Gross Profit], [Total Revenue])
+
+Ad Spend = SUM(marketing_spend[spend_inr])
+
+Blended ROAS = DIVIDE([Total Revenue], [Ad Spend])
+
+TACOS % = DIVIDE([Ad Spend], [Total Revenue])
+
+Return Rate % =
+DIVIDE(
+    CALCULATE(DISTINCTCOUNT(orders[order_id]), orders[order_status] = "returned"),
+    DISTINCTCOUNT(orders[order_id])
+)
+
+Suggested pages
+---------------
+1) Executive KPI — Revenue, AOV, GM%, TACOS, ROAS, return rate
+2) Product & category profitability
+3) Retention / RFM summary (import SQL output tables)

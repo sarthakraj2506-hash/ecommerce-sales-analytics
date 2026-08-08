@@ -1,0 +1,40 @@
+product_id,product_name,category,unit_cost,list_price
+1,Slim Fit Jeans - Indigo,Jeans,953.07,2050.15
+2,Slim Fit Jeans - Black,Jeans,1008.09,2376.97
+3,Slim Fit Jeans - Light,Jeans,511.22,1319.19
+4,Relaxed Jeans - Indigo,Jeans,944.74,2294.64
+5,Relaxed Jeans - Black,Jeans,533.27,1152.04
+6,Relaxed Jeans - Light,Jeans,691.02,1756.16
+7,Cargo Denim - Indigo,Jeans,868.51,2134.99
+8,Cargo Denim - Black,Jeans,738.22,1463.0
+9,Cargo Denim - Light,Jeans,810.48,1500.24
+10,Bootcut Jeans - Indigo,Jeans,987.96,2277.58
+11,Bootcut Jeans - Black,Jeans,942.76,1964.35
+12,Bootcut Jeans - Light,Jeans,1080.95,2718.05
+13,Trucker Jacket - Indigo,Jackets,955.95,1869.56
+14,Trucker Jacket - Black,Jackets,753.37,1382.46
+15,Trucker Jacket - Light,Jackets,550.29,1291.22
+16,Sherpa Jacket - Indigo,Jackets,934.1,2404.37
+17,Sherpa Jacket - Black,Jackets,661.79,1387.35
+18,Sherpa Jacket - Light,Jackets,755.21,1473.85
+19,Denim Shirt Jacket - Indigo,Jackets,534.45,1165.4
+20,Denim Shirt Jacket - Black,Jackets,597.49,1395.65
+21,Denim Shirt Jacket - Light,Jackets,734.15,1810.52
+22,Oxford Shirt - Indigo,Shirts,905.17,1855.51
+23,Oxford Shirt - Black,Shirts,990.97,2421.74
+24,Oxford Shirt - Light,Shirts,701.86,1425.24
+25,Overshirt - Indigo,Shirts,893.62,1708.43
+26,Overshirt - Black,Shirts,579.94,1047.31
+27,Overshirt - Light,Shirts,961.5,2242.11
+28,Work Shirt - Indigo,Shirts,908.36,2202.39
+29,Work Shirt - Black,Shirts,748.3,1687.4
+30,Work Shirt - Light,Shirts,540.87,1023.12
+31,Belt - Indigo,Accessories,884.46,1925.36
+32,Belt - Black,Accessories,817.4,1971.58
+33,Belt - Light,Accessories,862.57,1934.62
+34,Cap - Indigo,Accessories,813.48,1662.08
+35,Cap - Black,Accessories,470.03,1010.27
+36,Cap - Light,Accessories,589.48,1253.72
+37,Socks Pack - Indigo,Accessories,1004.71,1996.52
+38,Socks Pack - Black,Accessories,487.9,988.04
+39,Socks Pack - Light,Accessories,640.84,1492.85
